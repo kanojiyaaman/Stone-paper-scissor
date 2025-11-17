@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.choices button {
+    padding: 10px 25px;
+    font-size: 22px;
+    margin: 10px;
+    cursor: pointer;
+}
